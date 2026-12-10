@@ -1,0 +1,11 @@
+# Compiled Java classes
+bin/
+*.class
+
+# Local backup folder
+backup_before_lcd/
+
+# OS / IDE metadata
+.DS_Store
+Thumbs.db
+*.log
